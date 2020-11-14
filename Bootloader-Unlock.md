@@ -2,8 +2,8 @@
 
 ### Method 1
 
-1. Extract the zip
-2. [Download this archive](https://drive.google.com/file/d/1neSthq-duf1EH1upCQof9CRyv2cw0YEY/view?usp=sharing)
+1. [Download this archive](https://drive.google.com/file/d/1neSthq-duf1EH1upCQof9CRyv2cw0YEY/view?usp=sharing)
+2. Extract the zip
 3. Plugin your phone 
 4. Run unlockbootloader.bat
 5. Run flash recovery.bat to flash recovery (optional)
