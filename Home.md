@@ -7,7 +7,7 @@
 - Wipe data, vendor, cache and dalvik
 - Flash [vendor+firmware zip](https://drive.google.com/open?id=1XB9aqgd8Wx9IOBFMIUsPVLmhTB4QPfD-) (from ZUI 11.5.117)
 - Flash ROM zip
-- Flash Gapps zip
+- Flash [GApps](https://github.com/GiaSen/device_lenovo_kunlun2/wiki/GApps) zip
 - Flash Magisk zip if you want to root
 - Reboot and enjoy your custom ROM
 
@@ -15,6 +15,8 @@
 * When formatting data you'll lose all your internal storage, data and apps
 * Pixel Experience already has Gapps
  
+***
+
 If you are having any issue flashing you can ask for help in our Telegram groups
 * [@LenovoK10Note](https://t.me/LenovoK10Note)
 * [@Lenovoz6lite](https://t.me/Lenovoz6lite)
