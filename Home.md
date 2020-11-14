@@ -1,4 +1,6 @@
-**First of all, unlock your bootloader if you haven't done yet.**
+[**First of all, unlock your bootloader if you haven't done yet.**](https://github.com/GiaSen/device_lenovo_kunlun2/wiki/Bootloader-Unlock)
+
+***
 
 # How to clean flash
 - Use latest [official TWRP](https://twrp.me/lenovo/lenovok10note.html) or OrangeFox or SHRP
