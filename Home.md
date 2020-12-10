@@ -17,6 +17,8 @@
 * When formatting data you'll lose all your internal storage, data and apps
 * Pixel Experience already has Gapps
  
+v3 vendor
+- Fixed dark bootanimation on SELinux enforcing builds
 ***
 
 If you are having any issue flashing you can ask for help in our Telegram groups
