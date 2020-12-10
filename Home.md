@@ -20,7 +20,7 @@
 v3 vendor
 - Fixed dark bootanimation on SELinux enforcing builds
 v2 vendor
-Switched to FBE from FDE encryption method
+- Switched to FBE from FDE encryption method
 ***
 
 If you are having any issue flashing you can ask for help in our Telegram groups
