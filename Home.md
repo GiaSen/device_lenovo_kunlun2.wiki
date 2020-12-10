@@ -7,7 +7,7 @@
 - Go to Wipe section and Format Data, then write _yes_ to confirm
 - Reboot recovery (to recovery)
 - Wipe data, vendor, cache and dalvik
-- Flash [vendor+firmware zip](https://drive.google.com/open?id=1XB9aqgd8Wx9IOBFMIUsPVLmhTB4QPfD-) (from ZUI 11.5.117)
+- Flash [vendor+firmware zip](https://drive.google.com/file/d/1sLWwV_4NQPTVPnMiKuaJzqZ_Gmme-nBM/view?usp=sharing) (from ZUI 11.5.117 v3)
 - Flash ROM zip
 - Flash [GApps](https://github.com/GiaSen/device_lenovo_kunlun2/wiki/GApps) zip
 - Flash Magisk zip if you want to root
