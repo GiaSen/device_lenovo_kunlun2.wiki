@@ -3,7 +3,7 @@
 ***
 
 # How to clean flash
-- Use latest [official TWRP](https://sourceforge.net/projects/mauronofrio-twrp/files/Kunlun2/twrp-3.4.0-10-kunlun2-mauronofrio.img/download) or OrangeFox or SHRP
+- Use latest [official TWRP](https://twrp.me/lenovo/lenovok10note.html)
 - Go to Wipe section and Format Data, then write _yes_ to confirm
 - Reboot recovery (to recovery)
 - Wipe data, vendor, cache and dalvik
