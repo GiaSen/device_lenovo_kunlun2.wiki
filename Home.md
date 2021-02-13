@@ -7,7 +7,7 @@
 - Go to Wipe section and Format Data, then write _yes_ to confirm
 - Reboot recovery (to recovery)
 - Wipe data, vendor, cache and dalvik
-- Flash [vendor+firmware zip](https://drive.google.com/file/d/1sLWwV_4NQPTVPnMiKuaJzqZ_Gmme-nBM/view?usp=sharing) (from ZUI 11.5.117 v3)
+- Flash [vendor+firmware zip](https://drive.google.com/file/d/1sLWwV_4NQPTVPnMiKuaJzqZ_Gmme-nBM/view?usp=sharing) or [vendor+firmware INDIA_GPS zip](https://drive.google.com/file/d/1BvJ5TmwNf3FhvXOm5veVYrBKhtSdPrnV/view) (both are from ZUI 11.5.117)
 - Flash ROM zip
 - Flash [GApps](https://github.com/GiaSen/device_lenovo_kunlun2/wiki/GApps) zip
 - Flash Magisk zip if you want to root
@@ -16,7 +16,10 @@
 ## Notes:
 * When formatting data you'll lose all your internal storage, data and apps
 * Pixel Experience already has Gapps
- 
+
+v3 vendor INDIA/ROW GPS
+- Android 9 GPS Stack from 11.0.224 in Android 10 117 vendor v3
+*** 
 v3 vendor
 - Fixed dark bootanimation on SELinux enforcing builds
 ***
