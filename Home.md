@@ -16,6 +16,7 @@
 ## Notes:
 * When formatting data you'll lose all your internal storage, data and apps
 * Pixel Experience already has Gapps
+* You can safely change vendor with dirty flashing if your GPS isn't working properly on a version
 
 v3 vendor INDIA/ROW GPS
 - Android 9 GPS Stack from 11.0.224 in Android 10 117 vendor v3
