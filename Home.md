@@ -4,7 +4,7 @@
 
 # How to clean flash a new ROM, with OSS vendor
 - Use latest [official TWRP](https://twrp.me/lenovo/lenovok10note.html)
-- [Check if your device is kunlun2 or kunlun2_row](aa)
+- [Check if your device is kunlun2 or kunlun2_row](https://github.com/GiaSen/device_lenovo_kunlun2/wiki/kunlun2-or-kunlun2_row)
 - Go to Wipe section and Format Data, then write _yes_ to confirm
 - Reboot recovery (to recovery)
 - Wipe data, vendor, cache and dalvik
