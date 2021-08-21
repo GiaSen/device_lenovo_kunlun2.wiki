@@ -2,7 +2,17 @@
 
 ***
 
-# How to clean flash
+# How to clean flash a new ROM, with OSS vendor
+- Use latest [official TWRP](https://twrp.me/lenovo/lenovok10note.html)
+- Go to Wipe section and Format Data, then write _yes_ to confirm
+- Reboot recovery (to recovery)
+- Wipe data, vendor, cache and dalvik
+- Flash ROM zip
+- Flash [GApps](https://github.com/GiaSen/device_lenovo_kunlun2/wiki/GApps) zip (PE/PE+ ALREADY HAS GAPPS)
+- Flash Magisk zip if you want to root
+- Reboot and enjoy your custom ROM
+
+# How to clean flash an old ROM, with prebuilt vendor
 - Use latest [official TWRP](https://twrp.me/lenovo/lenovok10note.html)
 - Go to Wipe section and Format Data, then write _yes_ to confirm
 - Reboot recovery (to recovery)
